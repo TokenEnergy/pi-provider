@@ -8,19 +8,7 @@ no manual model lists to maintain.
 ## Install
 
 ```bash
-pi install npm:@tokenenergy/pi-provider
-```
-
-Or install straight from git before the first npm release:
-
-```bash
 pi install git:github.com/TokenEnergy/pi-provider
-```
-
-To try it once without adding it to settings:
-
-```bash
-pi -e git:github.com/TokenEnergy/pi-provider
 ```
 
 ## Set up credentials
@@ -66,4 +54,4 @@ effect in a running session after `/reload`.
 
 ## License
 
-TBD — pick one before the first npm release.
+TBD.
