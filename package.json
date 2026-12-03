@@ -1,0 +1,26 @@
+{
+  "name": "@tokenenergy/pi-provider",
+  "version": "0.1.0",
+  "description": "Pi coding-agent provider for TokenEnergy: live model discovery from the TokenEnergy API.",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TokenEnergy/pi-provider.git"
+  },
+  "scripts": {
+    "clean": "echo 'nothing to clean'",
+    "build": "echo 'nothing to build'",
+    "check": "echo 'nothing to check'"
+  },
+  "pi": {
+    "extensions": ["./extensions/tokenenergy.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "pi-coding-agent": ">=1.6.0"
+  }
+}
