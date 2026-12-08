@@ -51,7 +51,7 @@ async function fetchCatalog(key: string, signal: AbortSignal): Promise<ChatModel
 			input: ["text"],
 			reasoning: false,
 			contextWindow,
-			maxTokens: Math.min(contextWindow, tokenLimit(metadata?.max_output_tokens, 4_096)),
+			maxTokens: Math.min(contextWindow, tokenLimit(metadata?.max_output_tokens, 65_536)),
 			// Published rates are pre-markup EUR/token, not Pi's USD/million billing estimate.
 			cost: { input: 0, output: 0, cacheRead: 0, cacheWrite: 0 },
 		});
