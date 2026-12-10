@@ -5,6 +5,9 @@ It registers the `TokenEnergy` provider, discovers your live model catalog from 
 TokenEnergy API, and streams completions through the OpenAI-compatible chat API —
 no manual model lists to maintain.
 
+API requests use `https://api.tokenenergy.eu/v1`. Existing TokenEnergy API keys
+continue to work; no credential migration is needed.
+
 ## Install
 
 ```bash

@@ -3,7 +3,7 @@ import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
 // The model picker shows the provider ID as the badge, so this doubles as its display tag.
 const PROVIDER = "TokenEnergy";
-const BASE_URL = "https://tokenenergy.eu/v1";
+const BASE_URL = "https://api.tokenenergy.eu/v1";
 const KEY_ENV = "TOKENENERGY_API_KEY";
 
 type ChatModel = Model<"openai-completions">;

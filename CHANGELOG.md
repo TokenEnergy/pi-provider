@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Use `https://api.tokenenergy.eu/v1` for login validation, model discovery, and
+  completions. Existing API keys remain valid.
+
 ## [0.1.0] - 2026-12-03
 
 - Initial release.
